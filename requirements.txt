@@ -1,0 +1,9 @@
+# Network Monitor Dependencies
+# No external dependencies required for core functionality!
+# Uses only Python standard library: socket, struct, time, collections, datetime, json
+
+# Optional dependencies (not required for basic functionality):
+# colorama>=0.4.6  # For colored console output (optional)
+
+# For packet capture on Windows (optional, Linux users ignore):
+# pypcap>=1.2.0
